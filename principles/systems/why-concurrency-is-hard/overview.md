@@ -16,7 +16,7 @@ status: draft
 
 **Schuchert temiz eşzamanlı program yazmayı çok zor bulur. Ona göre dışarıdan doğru görünen ama derinde bozuk olan çok iş parçacıklı kodu yazmak kolaydır; böyle kod çoğu zaman ancak sistem yük altına girince bozulur** (13. bölüm Eşzamanlılık, Brett L. Schuchert: giriş, [sayfa 178](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-178.js)). Eşzamanlılık neyin yapılacağını ne zaman yapılacağından ayırır [sayfa 178](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-178.js); ama her zaman hızlandırmaz ve çoğu zaman tasarımı köklü biçimde değiştirir [sayfa 179–180](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-179.js). İki iş parçacığı paylaşınca tek bir satır bile çok sayıda yürütme yolu doğurur [sayfa 180](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-180.js).
 
-◇ Konunun kaynağı Brett L. Schuchert'in 13. bölüm Eşzamanlılık'taki ilk dört başlığı ile Ek A Eşzamanlılık II'deki yürütme yolları bölümüdür. Ek A'nın istemci ve sunucu örneği iş parçacığı yönetimini tek yerde toplamayı gösterdiği için "Eşzamanlılık savunma ilkeleri" konusuna kalır.
+◇ Konunun kaynağı Brett L. Schuchert'in 13. bölüm Eşzamanlılık'taki ilk dört başlığı ile Ek A Eşzamanlılık II'deki yürütme yolları bölümüdür. Ek A'nın istemci ve sunucu örneği iş parçacığı yönetimini tek yerde toplamayı gösterdiği için [Eşzamanlılık savunma ilkeleri](../concurrency-defense/overview.md) konusuna kalır.
 
 ## İlkeler
 

@@ -25,7 +25,7 @@ Schuchert eşzamanlılığı bir ayrıştırma stratejisi olarak tanımlar: neyi
 1. [Kaygıları ayırmak](separating-concerns/overview.md): Kurulumun ayrıntıları ve kalıcılık, güvenlik, işlem gibi sistemin her yanına dokunan kaygılar iş mantığından nasıl ayrı tutulur?
 2. [Standartlar ve alana özgü diller](standards-and-domain-languages/overview.md): Bir standart ne zaman benimsenir, sistem kendi alanının dilini nasıl konuşur?
 3. [Eşzamanlılık neden zordur?](why-concurrency-is-hard/overview.md): Eşzamanlılık neyi çözer, hangi yanılgılar ve zorluklarla gelir?
-4. Eşzamanlılık savunma ilkeleri (henüz yazılmadı): Eşzamanlı kod hangi ilkelerle sade ve güvenli tutulur; hangi kütüphaneler ve çalışma modelleri bilinmelidir?
+4. [Eşzamanlılık savunma ilkeleri](concurrency-defense/overview.md): Eşzamanlı kod hangi ilkelerle sade ve güvenli tutulur; hangi kütüphaneler ve çalışma modelleri bilinmelidir?
 5. Kilitler ve ölü kilit (henüz yazılmadı): Senkronize kod nasıl küçük tutulur, metotlar arası bağımlılıklar ve ölü kilit nasıl önlenir, geçirim nasıl artırılır?
 6. İş parçacıklı kodu test etmek (henüz yazılmadı): İş parçacıklı kod nasıl test edilir, hatalar nasıl ortaya çıkarılır?
 
