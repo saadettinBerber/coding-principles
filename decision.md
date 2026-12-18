@@ -39,7 +39,7 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 | **D30:** "Sistemler" konu grubu düğümünü ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D31:** "Kaygıları ayırmak" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D32:** "Standartlar ve alana özgü diller" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
-| **D33:** "Eşzamanlılık neden zordur?" notunu ekle. | Yapılmadı |
+| **D33:** "Eşzamanlılık neden zordur?" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D34:** "Eşzamanlılık savunma ilkeleri" notunu ekle. | Yapılmadı |
 | **D35:** "Kilitler ve ölü kilit" notunu ekle. | Yapılmadı |
 | **D36:** "İş parçacıklı kodu test etmek" notunu ekle. | Yapılmadı |
@@ -75,7 +75,7 @@ Her konu notu bir soruyu cevaplar. Kaynak sütunu notun ana kanıtını gösteri
 | D30 | Konu grubu düğümü | Grup sorusu | 11. ve 13. bölüm, Ek A; 8. bölüm bağlantıyla | `systems/overview.md` |
 | D31 | Kaygıları ayırmak | Kurulumun ayrıntıları ve kalıcılık, güvenlik, işlem gibi sistemin her yanına dokunan kaygılar iş mantığından nasıl ayrı tutulur? | 11. bölüm Sistemler (Kevin Dean Wampler): Bir Şehri Nasıl İnşa Edersiniz?, Fabrikalar, Çapraz Kesim Kaygıları, Java Vekilleri, Saf Java AOP Framework'leri, AspectJ Görünümleri (sayfa 154–156, 160–166) | `systems/separating-concerns/` |
 | D32 | Standartlar ve alana özgü diller | Bir standart ne zaman benimsenir, sistem kendi alanının dilini nasıl konuşur? | 11. bölüm: Standartları Akıllıca Kullanın, Kanıtlanabilir Değer Kattıklarında; Sistemler Alana Özgü Dillere İhtiyaç Duyar (sayfa 168–169) | `systems/standards-and-domain-languages/` |
-| D33 | Eşzamanlılık neden zordur? | Eşzamanlılık neyi çözer, hangi yanılgılar ve zorluklarla gelir? | 13. bölüm Eşzamanlılık (Brett L. Schuchert): Eşzamanlılık Neden?, Efsaneler ve Yanılgılar, Zorluklar (sayfa 178–180); Ek A Eşzamanlılık II (Brett L. Schuchert): Olası Yürütme Yolları (sayfa 321–326) | `systems/why-concurrency-is-hard/` |
+| D33 | Eşzamanlılık neden zordur? | Eşzamanlılık neyi çözer, hangi yanılgılar ve zorluklarla gelir? | 13. bölüm Eşzamanlılık (Brett L. Schuchert): Eşzamanlılık Neden?, Efsaneler ve Yanılgılar, Zorluklar (sayfa 178–180); Ek A Eşzamanlılık II (Brett L. Schuchert): Olası Yürütme Yolları, Yol Sayısı, Sonuç (sayfa 321–323, 326) | `systems/why-concurrency-is-hard/` |
 | D34 | Eşzamanlılık savunma ilkeleri | Eşzamanlı kod hangi ilkelerle sade ve güvenli tutulur; hangi kütüphaneler ve çalışma modelleri bilinmelidir? | 13. bölüm: Eşzamanlılık Savunma İlkeleri, Kütüphanenizi Tanıyın, Çalışma Modellerinizi Tanıyın, Doğru Kapanış Kodu Yazmak Zordur (sayfa 180–186); Ek A: İstemci/Sunucu Örneği, Kütüphanenizi Tanıyın (sayfa 317–321, 326–329) | `systems/concurrency-defense/` |
 | D35 | Kilitler ve ölü kilit | Senkronize kod nasıl küçük tutulur, metotlar arası bağımlılıklar ve ölü kilit nasıl önlenir, geçirim nasıl artırılır? | 13. bölüm: Senkronize Metotlar Arasındaki Bağımlılıklardan Sakının, Senkronize Bölümleri Küçük Tutun (sayfa 185); Ek A: Metotlar Arasındaki Bağımlılıklar Eşzamanlı Kodu Bozabilir, Geçirimi Artırmak, Ölü Kilit (sayfa 329–338) | `systems/locks-and-deadlock/` |
 | D36 | İş parçacıklı kodu test etmek | İş parçacıklı kod nasıl test edilir, hatalar nasıl ortaya çıkarılır? | 13. bölüm: İş Parçacıklı Kodu Test Etme ve alt başlıkları, Sonuç (sayfa 186–190); Ek A: Çok İş Parçacıklı Kodu Test Etme, İş Parçacığı Tabanlı Kodu Test Etmek İçin Araç Desteği (sayfa 339–342) | `systems/testing-threaded-code/` |
