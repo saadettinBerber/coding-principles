@@ -31,7 +31,7 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 | **D22:** Sınıflar konu grubunun notlarını planla. Önceki not yok; konu listesi kitabın 10. bölüm Sınıflar, 6. bölüm Nesneler ve Veri Yapıları ve 12. bölüm Ortaya Çıkış bölümlerinden çıkarılır, sonra her not ayrı satıra bölünür. | Planlandı (D24–D29, aşağıdaki plan); kullanıcı onayı bekliyor |
 | **D23:** Sistemler konu grubunun notlarını planla. Önceki not yok; konu listesi 11. bölüm Sistemler, 8. bölüm Sınırlar, 13. bölüm Eşzamanlılık ve Ek A'dan çıkarılır, sonra her not ayrı satıra bölünür. | Planlandı (D30–D36, aşağıdaki plan); kullanıcı onayı bekliyor |
 | **D24:** "Sınıflar" konu grubu düğümünü ekle. | Yazıldı; kullanıcı onayı bekliyor |
-| **D25:** "Nesne mi, veri yapısı mı?" notunu ekle. | Yapılmadı |
+| **D25:** "Nesne mi, veri yapısı mı?" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D26:** "Yabancılarla konuşma: Demeter yasası" notunu ekle. | Yapılmadı |
 | **D27:** "Küçük sınıf, tek sorumluluk" notunu ekle. | Yapılmadı |
 | **D28:** "Bütünlüğü korumak küçük sınıflar doğurur" notunu ekle. | Yapılmadı |

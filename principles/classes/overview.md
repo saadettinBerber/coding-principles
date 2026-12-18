@@ -22,7 +22,7 @@ Sınıfın verisini gizleyip gizlemeyeceği de bir seçimdir. Martin'e göre nes
 
 ## Konular
 
-1. Nesne mi, veri yapısı mı? (henüz yazılmadı): Bir tür verisini gizleyip davranış mı sunmalı, yoksa verisini açıp kayda değer bir davranış sunmadan mı kalmalı?
+1. [Nesne mi, veri yapısı mı?](objects-and-data-structures/overview.md): Bir tür verisini gizleyip davranış mı sunmalı, yoksa verisini açıp kayda değer bir davranış sunmadan mı kalmalı?
 2. Yabancılarla konuşma: Demeter yasası (henüz yazılmadı): Bir modül, kullandığı nesnelerin iç yapısını ne kadar bilmeli?
 3. Küçük sınıf, tek sorumluluk (henüz yazılmadı): Bir sınıf ne kadar büyük olmalı, büyüklüğü neyle ölçülür?
 4. Bütünlüğü korumak küçük sınıflar doğurur (henüz yazılmadı): Bir sınıfın değişkenleri ve metotları ne zaman birbirine aittir, bütünlük azalınca ne yapılır?
