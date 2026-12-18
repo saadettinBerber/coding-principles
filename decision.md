@@ -35,7 +35,7 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 | **D26:** "Yabancılarla konuşma: Demeter yasası" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D27:** "Küçük sınıf, tek sorumluluk" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D28:** "Bütünlüğü korumak küçük sınıflar doğurur" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
-| **D29:** "Değişim için düzenleme" notunu ekle. | Yapılmadı |
+| **D29:** "Değişim için düzenleme" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D30:** "Sistemler" konu grubu düğümünü ekle. | Yapılmadı |
 | **D31:** "Kaygıları ayırmak" notunu ekle. | Yapılmadı |
 | **D32:** "Standartlar ve alana özgü diller" notunu ekle. | Yapılmadı |
