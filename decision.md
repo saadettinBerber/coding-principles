@@ -38,7 +38,7 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 | **D29:** "Değişim için düzenleme" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D30:** "Sistemler" konu grubu düğümünü ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D31:** "Kaygıları ayırmak" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
-| **D32:** "Standartlar ve alana özgü diller" notunu ekle. | Yapılmadı |
+| **D32:** "Standartlar ve alana özgü diller" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D33:** "Eşzamanlılık neden zordur?" notunu ekle. | Yapılmadı |
 | **D34:** "Eşzamanlılık savunma ilkeleri" notunu ekle. | Yapılmadı |
 | **D35:** "Kilitler ve ölü kilit" notunu ekle. | Yapılmadı |
