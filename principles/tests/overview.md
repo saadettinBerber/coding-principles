@@ -24,7 +24,7 @@ Sınırlardaki kod net bir ayrıma ve beklentileri tanımlayan testlere ihtiyaç
 ## Konular
 
 1. [Neden temiz test?](why-clean-tests/overview.md): Test güdümlü geliştirmenin üç yasası hangi döngüyü kurar, testler neden üretim kodu kadar temiz tutulmalı?
-2. Temiz test nasıl yazılır? (henüz yazılmadı): Bir testi okunur kılan nedir, alana özgü test dili nasıl kurulur, bir test kaç kavramı sınamalı?
+2. [Temiz test nasıl yazılır?](writing-clean-tests/overview.md): Bir testi okunur kılan nedir, alana özgü test dili nasıl kurulur, bir test kaç kavramı sınamalı?
 3. F.I.R.S.T.: temiz testin beş kuralı (henüz yazılmadı): Temiz test hangi beş kurala uyar?
 4. Nelerden ödün verilir? (henüz yazılmadı): Test kodunda nelerden ödün verilebilir, nelerden hiçbir zaman verilmez?
 5. Kapsam ve uç durumlar (henüz yazılmadı): Bir test paketi ne zaman yetersizdir, sınır koşulları ve hataların çevresi nasıl sınanır?
