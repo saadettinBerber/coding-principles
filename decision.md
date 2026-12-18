@@ -26,7 +26,7 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 | **D17:** "Nelerden ödün verilir?" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D18:** "Kapsam ve uç durumlar" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D19:** "Sınırlar ve öğrenme testleri" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
-| **D20:** "Soyutlamanın arkasından test" notunu ekle. | Yapılmadı |
+| **D20:** "Soyutlamanın arkasından test" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D21:** "Mimariyi test güdümlü geliştirmek" notunu ekle. | Yapılmadı |
 | **D22:** Sınıflar konu grubunun notlarını planla. Önceki not yok; konu listesi kitabın 10. bölüm Sınıflar, 6. bölüm Nesneler ve Veri Yapıları ve 12. bölüm Ortaya Çıkış bölümlerinden çıkarılır, sonra her not ayrı satıra bölünür. | Yapılmadı |
 | **D23:** Sistemler konu grubunun notlarını planla. Önceki not yok; konu listesi 11. bölüm Sistemler, 8. bölüm Sınırlar, 13. bölüm Eşzamanlılık ve Ek A'dan çıkarılır, sonra her not ayrı satıra bölünür. | Yapılmadı |

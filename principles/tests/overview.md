@@ -29,7 +29,7 @@ Sınırlardaki kod net bir ayrıma ve beklentileri tanımlayan testlere ihtiyaç
 4. [Nelerden ödün verilir?](what-to-compromise/overview.md): Test kodunda nelerden ödün verilebilir, nelerden hiçbir zaman verilmez?
 5. [Kapsam ve uç durumlar](coverage-and-edge-cases/overview.md): Bir test paketi ne zaman yetersizdir, sınır koşulları ve hataların çevresi nasıl sınanır?
 6. [Sınırlar ve öğrenme testleri](boundaries-and-learning-tests/overview.md): Kontrolümüz dışındaki ya da henüz var olmayan kod nasıl öğrenilir, nasıl sınanır ve sistemin geri kalanından nasıl ayrı tutulur?
-7. Soyutlamanın arkasından test (henüz yazılmadı): Değişken bir ayrıntıya bağlı kod nasıl test edilir?
+7. [Soyutlamanın arkasından test](test-behind-abstraction/overview.md): Değişken bir ayrıntıya bağlı kod nasıl test edilir?
 8. Mimariyi test güdümlü geliştirmek (henüz yazılmadı): Mimari, baştan büyük bir tasarım yapmadan, basitten karmaşığa nasıl test güdümlü geliştirilir?
 
 ## İlişkiler
