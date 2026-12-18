@@ -33,7 +33,7 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 | **D24:** "Sınıflar" konu grubu düğümünü ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D25:** "Nesne mi, veri yapısı mı?" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D26:** "Yabancılarla konuşma: Demeter yasası" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
-| **D27:** "Küçük sınıf, tek sorumluluk" notunu ekle. | Yapılmadı |
+| **D27:** "Küçük sınıf, tek sorumluluk" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D28:** "Bütünlüğü korumak küçük sınıflar doğurur" notunu ekle. | Yapılmadı |
 | **D29:** "Değişim için düzenleme" notunu ekle. | Yapılmadı |
 | **D30:** "Sistemler" konu grubu düğümünü ekle. | Yapılmadı |
