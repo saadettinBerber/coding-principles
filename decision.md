@@ -41,7 +41,7 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 | **D32:** "Standartlar ve alana özgü diller" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D33:** "Eşzamanlılık neden zordur?" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D34:** "Eşzamanlılık savunma ilkeleri" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
-| **D35:** "Kilitler ve ölü kilit" notunu ekle. | Yapılmadı |
+| **D35:** "Kilitler ve ölü kilit" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D36:** "İş parçacıklı kodu test etmek" notunu ekle. | Yapılmadı |
 
 </details>
