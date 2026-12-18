@@ -24,7 +24,7 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 | **D15:** "Temiz test nasıl yazılır?" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D16:** "F.I.R.S.T.: temiz testin beş kuralı" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D17:** "Nelerden ödün verilir?" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
-| **D18:** "Kapsam ve uç durumlar" notunu ekle. | Yapılmadı |
+| **D18:** "Kapsam ve uç durumlar" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D19:** "Sınırlar ve öğrenme testleri" notunu ekle. | Yapılmadı |
 | **D20:** "Soyutlamanın arkasından test" notunu ekle. | Yapılmadı |
 | **D21:** "Mimariyi test güdümlü geliştirmek" notunu ekle. | Yapılmadı |
