@@ -30,11 +30,11 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 | **D21:** "Mimariyi test güdümlü geliştirmek" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D22:** Sınıflar konu grubunun notlarını planla. Önceki not yok; konu listesi kitabın 10. bölüm Sınıflar, 6. bölüm Nesneler ve Veri Yapıları ve 12. bölüm Ortaya Çıkış bölümlerinden çıkarılır, sonra her not ayrı satıra bölünür. | Planlandı (D24–D29, aşağıdaki plan); kullanıcı onayı bekliyor |
 | **D23:** Sistemler konu grubunun notlarını planla. Önceki not yok; konu listesi 11. bölüm Sistemler, 8. bölüm Sınırlar, 13. bölüm Eşzamanlılık ve Ek A'dan çıkarılır, sonra her not ayrı satıra bölünür. | Planlandı (D30–D36, aşağıdaki plan); kullanıcı onayı bekliyor |
-| **D24:** "Sınıflar" konu grubu düğümünü ekle. | Yapılmadı |
+| **D24:** "Sınıflar" konu grubu düğümünü ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D25:** "Nesne mi, veri yapısı mı?" notunu ekle. | Yapılmadı |
 | **D26:** "Yabancılarla konuşma: Demeter yasası" notunu ekle. | Yapılmadı |
 | **D27:** "Küçük sınıf, tek sorumluluk" notunu ekle. | Yapılmadı |
-| **D28:** "Bütünlük sınıfı böler" notunu ekle. | Yapılmadı |
+| **D28:** "Bütünlüğü korumak küçük sınıflar doğurur" notunu ekle. | Yapılmadı |
 | **D29:** "Değişim için düzenleme" notunu ekle. | Yapılmadı |
 | **D30:** "Sistemler" konu grubu düğümünü ekle. | Yapılmadı |
 | **D31:** "Kaygıları ayırmak" notunu ekle. | Yapılmadı |
@@ -51,16 +51,16 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 
 Her konu notu bir soruyu cevaplar. Kaynak sütunu notun ana kanıtını gösterir; kartlar yazılırken sayfalar kitaptan yeniden doğrulanır. Klasör adları öneridir.
 
-**Sınıflar** (`principles/classes/`). Grup sorusu: Bir sınıf ne kadar büyük olmalı, verisini nasıl saklamalı ve değişime nasıl açık kalmalı?
+**Sınıflar** (`principles/classes/`). Grup sorusu: Bir sınıf verisini gizlemeli mi açmalı mı, başka nesnelerin içini ne kadar bilmeli, ne kadar büyük olmalı ve değişikliğin riskini azaltmak için nasıl düzenlenmeli?
 
 | İş | Konu | Soru | Kaynak | Klasör |
 |---|---|---|---|---|
 | D24 | Konu grubu düğümü | Grup sorusu | 6., 10. ve 12. bölüm; konular aşağıda | `classes/overview.md` |
-| D25 | Nesne mi, veri yapısı mı? | Bir tür verisini gizleyip davranış mı sunmalı, yoksa verisini açıp davranışsız mı kalmalı? | 6. bölüm Nesneler ve Veri Yapıları: Veri Soyutlama, Veri/Nesne Karşı Simetrisi, Melez Yapılar, Veri Aktarım Nesneleri, Aktif Kayıt, Sonuç (sayfa 93–97, 99–101); 17. bölüm Genel Kurallar: Çok Fazla Bilgi (sayfa 291) | `classes/objects-and-data-structures/` |
+| D25 | Nesne mi, veri yapısı mı? | Bir tür verisini gizleyip davranış mı sunmalı, yoksa verisini açıp kayda değer bir davranış sunmadan mı kalmalı? | 6. bölüm Nesneler ve Veri Yapıları: Veri Soyutlama, Veri/Nesne Karşı Simetrisi, Melez Yapılar, Veri Aktarım Nesneleri, Aktif Kayıt, Sonuç (sayfa 93–97, 99–101); 17. bölüm Genel Kurallar: Çok Fazla Bilgi (sayfa 291) | `classes/objects-and-data-structures/` |
 | D26 | Yabancılarla konuşma: Demeter yasası | Bir modül, kullandığı nesnelerin iç yapısını ne kadar bilmeli? | 6. bölüm: Demeter Yasası, Tren Kazaları, Yapıyı Gizleme (sayfa 97–100); 17. bölüm Genel Kurallar: Özellik Kıskançlığı, Geçişli Gezinmeden Kaçının (sayfa 293–294, 306) | `classes/law-of-demeter/` |
 | D27 | Küçük sınıf, tek sorumluluk | Bir sınıf ne kadar büyük olmalı, büyüklüğü neyle ölçülür? | 10. bölüm Sınıflar (Jeff Langr ile): Sınıf Düzeni, Kapsülleme, Sınıflar Küçük Olmalı!, Tek Sorumluluk İlkesi (sayfa 136–140); 12. bölüm Ortaya Çıkış (Jeff Langr): Küçük Sınıflar ve Metotlar (sayfa 176); 17. bölüm Genel Kurallar: Yanlış Yerleştirilmiş Sorumluluk (sayfa 295) | `classes/small-classes/` |
-| D28 | Bütünlük sınıfı böler | Bir sınıfın değişkenleri ve metotları ne zaman birbirine aittir, bütünlük azalınca ne yapılır? | 10. bölüm: Bütünlük, Bütünlüğü Korumak Çok Sayıda Küçük Sınıf Doğurur (sayfa 140–147) | `classes/cohesion/` |
-| D29 | Değişim için düzenleme | Sınıflar, yeni bir ihtiyacı var olan kodu değiştirmeden karşılayacak biçimde nasıl düzenlenir? | 10. bölüm: Değişim İçin Düzenleme (sayfa 147–149); 17. bölüm Genel Kurallar: Yanlış Soyutlama Seviyesindeki Kod, Üst Sınıfların Türevlerine Bağımlı Olması, Uygunsuz Statik (sayfa 290–291, 296) | `classes/organizing-for-change/` |
+| D28 | Bütünlüğü korumak küçük sınıflar doğurur | Bir sınıfın değişkenleri ve metotları ne zaman birbirine aittir, bütünlük azalınca ne yapılır? | 10. bölüm: Bütünlük, Bütünlüğü Korumak Çok Sayıda Küçük Sınıf Doğurur (sayfa 140–147) | `classes/cohesion/` |
+| D29 | Değişim için düzenleme | Sınıflar değişikliğin riskini azaltacak biçimde nasıl düzenlenir ve bu düzenlemeye ne zaman girişilir? | 10. bölüm: Değişim İçin Düzenleme (sayfa 147–149); 17. bölüm Genel Kurallar: Yanlış Soyutlama Seviyesindeki Kod, Üst Sınıfların Türevlerine Bağımlı Olması, Uygunsuz Statik (sayfa 290–291, 296) | `classes/organizing-for-change/` |
 
 Örtüşmeler:
 
