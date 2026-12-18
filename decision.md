@@ -37,7 +37,7 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 | **D28:** "Bütünlüğü korumak küçük sınıflar doğurur" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D29:** "Değişim için düzenleme" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D30:** "Sistemler" konu grubu düğümünü ekle. | Yazıldı; kullanıcı onayı bekliyor |
-| **D31:** "Kaygıları ayırmak" notunu ekle. | Yapılmadı |
+| **D31:** "Kaygıları ayırmak" notunu ekle. | Yazıldı; kullanıcı onayı bekliyor |
 | **D32:** "Standartlar ve alana özgü diller" notunu ekle. | Yapılmadı |
 | **D33:** "Eşzamanlılık neden zordur?" notunu ekle. | Yapılmadı |
 | **D34:** "Eşzamanlılık savunma ilkeleri" notunu ekle. | Yapılmadı |
@@ -73,7 +73,7 @@ Her konu notu bir soruyu cevaplar. Kaynak sütunu notun ana kanıtını gösteri
 | İş | Konu | Soru | Kaynak | Klasör |
 |---|---|---|---|---|
 | D30 | Konu grubu düğümü | Grup sorusu | 11. ve 13. bölüm, Ek A; 8. bölüm bağlantıyla | `systems/overview.md` |
-| D31 | Kaygıları ayırmak | Kalıcılık, güvenlik, işlem gibi sistemin her yanına dokunan kaygılar iş mantığından nasıl ayrı tutulur? | 11. bölüm Sistemler (Kevin Dean Wampler): Bir Şehri Nasıl İnşa Edersiniz?, Fabrikalar, Çapraz Kesim Kaygıları, Java Vekilleri, Saf Java AOP Framework'leri, AspectJ Görünümleri (sayfa 154–156, 160–166) | `systems/separating-concerns/` |
+| D31 | Kaygıları ayırmak | Kurulumun ayrıntıları ve kalıcılık, güvenlik, işlem gibi sistemin her yanına dokunan kaygılar iş mantığından nasıl ayrı tutulur? | 11. bölüm Sistemler (Kevin Dean Wampler): Bir Şehri Nasıl İnşa Edersiniz?, Fabrikalar, Çapraz Kesim Kaygıları, Java Vekilleri, Saf Java AOP Framework'leri, AspectJ Görünümleri (sayfa 154–156, 160–166) | `systems/separating-concerns/` |
 | D32 | Standartlar ve alana özgü diller | Bir standart ne zaman benimsenir, sistem kendi alanının dilini nasıl konuşur? | 11. bölüm: Standartları Akıllıca Kullanın, Kanıtlanabilir Değer Kattıklarında; Sistemler Alana Özgü Dillere İhtiyaç Duyar (sayfa 168–169) | `systems/standards-and-domain-languages/` |
 | D33 | Eşzamanlılık neden zordur? | Eşzamanlılık neyi çözer, hangi yanılgılar ve zorluklarla gelir? | 13. bölüm Eşzamanlılık (Brett L. Schuchert): Eşzamanlılık Neden?, Efsaneler ve Yanılgılar, Zorluklar (sayfa 178–180); Ek A Eşzamanlılık II (Brett L. Schuchert): Olası Yürütme Yolları (sayfa 321–326) | `systems/why-concurrency-is-hard/` |
 | D34 | Eşzamanlılık savunma ilkeleri | Eşzamanlı kod hangi ilkelerle sade ve güvenli tutulur; hangi kütüphaneler ve çalışma modelleri bilinmelidir? | 13. bölüm: Eşzamanlılık Savunma İlkeleri, Kütüphanenizi Tanıyın, Çalışma Modellerinizi Tanıyın, Doğru Kapanış Kodu Yazmak Zordur (sayfa 180–186); Ek A: İstemci/Sunucu Örneği, Kütüphanenizi Tanıyın (sayfa 317–321, 326–329) | `systems/concurrency-defense/` |
