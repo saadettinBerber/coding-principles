@@ -21,7 +21,6 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 
 | Ne yapılacak? | Yapıldı mı? |
 |---|---|
-| **D14:** "Neden temiz test?" notunu ekle. | Yapılmadı |
 | **D15:** "Temiz test nasıl yazılır?" notunu ekle. | Yapılmadı |
 | **D16:** "F.I.R.S.T.: temiz testin beş kuralı" notunu ekle. | Yapılmadı |
 | **D17:** "Nelerden ödün verilir?" notunu ekle. | Yapılmadı |
@@ -39,7 +38,7 @@ Hedef: `coding-principles` deposundaki `main` dalı (GitHub, public: `saadettinB
 
 | Sıra / grup | İş | Ön koşul | Dal / worktree | Dosya sahipliği |
 |---|---|---|---|---|
-| 6 — testler | D14–D21, sırayla | Bir önceki not onaylandı | `main` → `.` | Her iş kendi not dosyası; üst düğümdeki liste |
+| 6 — testler | D15–D21, sırayla | Bir önceki not onaylandı | `main` → `.` | Her iş kendi not dosyası; üst düğümdeki liste |
 | 7 — planlama | D22, D23 | D21 | `main` → `.` | `decision.md` |
 
 Paralel çalışma yok: notlar adım adım, her biri onaylandıktan sonra sıradakine geçilerek yazılır. Klasör düzeni kök düğümün "Bu banka" bölümündedir; dosya adları öneridir.
