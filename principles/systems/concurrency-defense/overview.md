@@ -3,7 +3,7 @@ type: Konu
 title: Eşzamanlılık savunma ilkeleri
 description: Eşzamanlılık kodu öteki koddan ayrı tutulur ve iş parçacığı yönetimi az yerde toplanır. Paylaşılan veri en aza indirilir; kütüphane ve temel çalışma modelleri tanınır; kapanış erken düşünülür.
 tags: [clean-code]
-x-book: "Clean Code, 13. bölüm Eşzamanlılık (Brett L. Schuchert): Eşzamanlılık Savunma İlkeleri, Tek Sorumluluk İlkesi, Türeme: Verinin Kapsamını Sınırlayın, Türeme: Verinin Kopyalarını Kullanın, Türeme: İş Parçacıkları Mümkün Olduğunca Bağımsız Olmalı, Kütüphanenizi Tanıyın, İş Parçacığına Güvenli Koleksiyonlar, Çalışma Modellerinizi Tanıyın, Doğru Kapanış Kodu Yazmak Zordur, Sonuç (sayfa 180–186, 190); Ek A Eşzamanlılık II (Brett L. Schuchert): Sunucu Gözlemleri, Sonuç, Kütüphanenizi Tanıyın (sayfa 319–321, 326–329)"
+x-book: "Clean Code, 13. bölüm Eşzamanlılık (Brett L. Schuchert): Eşzamanlılık Savunma İlkeleri, Tek Sorumluluk İlkesi, Türeme: Verinin Kapsamını Sınırlayın, Türeme: Verinin Kopyalarını Kullanın, Türeme: İş Parçacıkları Mümkün Olduğunca Bağımsız Olmalı, Kütüphanenizi Tanıyın, İş Parçacığına Güvenli Koleksiyonlar, Çalışma Modellerinizi Tanıyın, Doğru Kapanış Kodu Yazmak Zordur, Sonuç (sayfa 180–186, 190); Ek A Eşzamanlılık II (Brett L. Schuchert): İstemci/Sunucu Örneği: Sunucu Gözlemleri, Sonuç; Kütüphanenizi Tanıyın (sayfa 319–321, 326–329)"
 generated: { by: "claude/opus-5.5", at: "2026-12-17T22:35:57Z" }
 status: draft
 ---
@@ -16,7 +16,7 @@ status: draft
 
 **Schuchert sistemleri eşzamanlı kodun sorunlarından korumak için bir dizi ilke ve teknik verir** (13. bölüm Eşzamanlılık, Brett L. Schuchert: Eşzamanlılık Savunma İlkeleri, [sayfa 180](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-180.js)). İlki, eşzamanlılık kodunu öteki koddan ayrı tutmaktır [sayfa 181](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-181.js). Bölümün sonucu da aynı yere döner: önce ve her şeyden önce tek sorumluluk ilkesine uyulur, iş parçacığından haberli kod habersiz koddan ayrılır ve küçük, odaklı tutulur (Sonuç, [sayfa 190](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-190.js)).
 
-◇ Konunun kaynağı Brett L. Schuchert'in 13. bölüm Eşzamanlılık'taki Eşzamanlılık Savunma İlkeleri, Kütüphanenizi Tanıyın, Çalışma Modellerinizi Tanıyın ve Doğru Kapanış Kodu Yazmak Zordur başlıkları ile Ek A'daki Sunucu Gözlemleri, Sonuç ve Kütüphanenizi Tanıyın bölümleridir. Senkronize bölümler, metotlar arası bağımlılıklar ve ölü kilit "Kilitler ve ölü kilit" konusuna kalır.
+◇ Konunun kaynağı Brett L. Schuchert'in 13. bölüm Eşzamanlılık'taki Eşzamanlılık Savunma İlkeleri, Kütüphanenizi Tanıyın, Çalışma Modellerinizi Tanıyın ve Doğru Kapanış Kodu Yazmak Zordur başlıkları ile Ek A'daki İstemci/Sunucu Örneği'nin Sunucu Gözlemleri ve Sonuç başlıkları ile Kütüphanenizi Tanıyın bölümüdür. Senkronize bölümler, metotlar arası bağımlılıklar ve ölü kilit "Kilitler ve ölü kilit" konusuna kalır.
 
 ## İlkeler
 

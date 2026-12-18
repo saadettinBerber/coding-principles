@@ -14,7 +14,7 @@ status: draft
 
 ## Kitap ne diyor?
 
-- **Yapıya katkı.** Kitaba göre bu ayrım geçirimi de yapıyı da belirgin biçimde iyileştirebilir: program tek büyük bir döngü yerine birlikte çalışan küçük birimlere bölünür, bu da sistemi anlamayı kolaylaştırabilir. Web kaplarındaki servlet'ler örnektir; ama kitap kabın sağladığı ayrışmanın kusursuz olmadığını, programcının yine dikkatli olması gerektiğini ekler [sayfa 178](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-178.js).
+- **Yapıya katkı.** Kitaba göre bu ayrım geçirimi de yapıyı da belirgin biçimde iyileştirebilir: program tek büyük bir döngü yerine birlikte çalışan küçük birimlere bölünür, bu da sistemi anlamayı kolaylaştırabilir. Web konteynerlerindeki servlet'ler örnektir; ama kitap konteynerin sağladığı ayrışmanın kusursuz olmadığını, programcının yine dikkatli olması gerektiğini ekler [sayfa 178](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-178.js).
 - **Yanıt süresi ve geçirim.** Bazı sistemlerde bu kısıtlar eşzamanlı çözümü gerektirir; kitap üç örnek verir: siteleri tek tek dolaştığı için süresi 24 saati aşan bir bilgi toplayıcı, kullanıcıları sırayla işledikçe kuyruğu uzayan bir sistem ve bütün veri kümelerini bitirmeden sonuç veremeyen bir çözümleme sistemi [sayfa 178–179](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-178.js).
 
 ## Plan yaparken

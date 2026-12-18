@@ -18,6 +18,8 @@ status: draft
 
 ◇ Konunun kaynağı 17. bölüm Kokular ve Sezgisel Kurallar'ın Testler grubundaki altı kural (Yetersiz Testler, Bir Kapsam Aracı Kullanın!, Sınır Koşullarını Test Edin, Hataların Yakınını Kapsamlı Biçimde Test Edin, Başarısızlık Desenleri Aydınlatıcıdır, Test Kapsamı Desenleri Aydınlatıcı Olabilir) ile Genel Kurallar'daki Sınırlarda Yanlış Davranış'tır. Örnekler, Martin'in bu kurallara yeri geldikçe atıf yaptığı 16. bölüm SerialDate'i Yeniden Düzenleme'den, ayrıca 15. bölüm JUnit'in İç Yapısı ile 9. bölüm Birim Testleri'nden gelir. Kapsam aracı ile kapsam desenlerini tek kartta toplamak bizim düzenimizdir.
 
+◇ Buradaki sınır koşulları kodun uç durumlarıdır; 8. bölümün üçüncü taraf kodla sınırı [Sınırlar ve öğrenme testleri](../boundaries-and-learning-tests/overview.md) konusundadır.
+
 ## İlkeler
 
 1. [Test paketi bozulabilecek her şeyi sınar](insufficient-tests.md): "Yeterli gibi görünüyor" ölçüt değildir; geçen testler de yetersiz olabilir.

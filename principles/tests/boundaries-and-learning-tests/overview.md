@@ -16,7 +16,7 @@ status: draft
 
 **Grenning'e göre sınırdaki kod açıkça ayrılmalı ve ondan ne beklendiğini söyleyen testlere sahip olmalıdır. Kodun çok büyük bir kısmının üçüncü tarafa özgü ayrıntıları bilmesinden kaçınılmalıdır; kontrol ettiğin bir şeye bağımlı olmak, kontrol etmediğin bir şeye bağımlı olmaktan daha iyidir** [sayfa 120](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-120.js). Üçüncü taraf kod öğrenme testleriyle tanınabilir [sayfa 116](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-116.js); sınır da üretim kodunun kullandığı biçimde testlerle desteklenmelidir [sayfa 118](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-118.js).
 
-◇ Konunun kaynağı James Grenning'in yazdığı 8. bölüm Sınırlar'ın tamamıdır; Michael Feathers'ın yazdığı 7. bölüm Hata Yönetimi'nden bir sayfa yardımcı kanıttır. Bölüm, ileride planlanacak Sistemler grubunun da kaynakları arasında olacaktır; burada sınırın öğrenilmesi, sınanması ve ayrı tutulması ele alındı.
+◇ Konunun kaynağı James Grenning'in yazdığı 8. bölüm Sınırlar'ın tamamıdır; Michael Feathers'ın yazdığı 7. bölüm Hata Yönetimi'nden bir sayfa yardımcı kanıttır. [Sistemler](../../systems/overview.md) grubu bu bölümü yeniden yazmaz, bu konuya bağlanır; burada sınırın öğrenilmesi, sınanması ve ayrı tutulması ele alındı.
 
 ## İlkeler
 

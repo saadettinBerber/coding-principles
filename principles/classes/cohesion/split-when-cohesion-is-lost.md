@@ -3,7 +3,7 @@ type: İlke
 title: Bütünlüğünü kaybeden sınıf bölünür
 description: Fonksiyonları küçük, parametre listelerini kısa tutmak bazen metotların yalnız bir alt kümesinin kullandığı örnek değişkenlerini çoğaltır; bu neredeyse her zaman büyük sınıftan çıkmaya çalışan bir sınıf olduğunu gösterir. Belirli değişkenleri paylaşan birkaç fonksiyon kendi başına bir sınıftır; sınıflar bütünlüğünü kaybedince bölünür.
 tags: [clean-code]
-x-book: "Clean Code, 10. bölüm Sınıflar (Jeff Langr ile birlikte): Bütünlük, Bütünlüğü Korumak Çok Sayıda Küçük Sınıf Doğurur (sayfa 140–141)"
+x-book: "Clean Code, 10. bölüm Sınıflar (Jeff Langr ile birlikte): Bütünlük, Bütünlüğü Korumak Çok Sayıda Küçük Sınıf Doğurur, Değişim İçin Düzenleme (sayfa 140–141, 147)"
 generated: { by: "claude/opus-5.5", at: "2026-12-17T22:12:29Z" }
 status: draft
 ---
@@ -25,6 +25,10 @@ status: draft
 ## Çiğnendiğini gösteren işaretler
 
 - Metotların yalnız bir alt kümesinin kullandığı örnek değişkenlerinin çoğalması [sayfa 140](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-140.js).
+
+## Aşırıya kaçma
+
+- Bölmenin asıl tetikleyicisi değişikliktir: kitaba göre sınıfın yalnız bir kısmına hizmet eden private metotlar iyileştirilecek yeri gösteren yararlı bir ipucudur, ama harekete geçirmesi gereken sistemdeki değişikliğin kendisidir; mantıksal olarak tamam sayılan bir sınıf bölünmeyebilir (Değişim İçin Düzenleme, [sayfa 147](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-147.js)). Bkz. [Sınıfı yeniden düzenlemenin asıl tetikleyicisi değişikliğin kendisi olmalıdır](../organizing-for-change/change-is-the-trigger.md).
 
 ## İlişkiler
 

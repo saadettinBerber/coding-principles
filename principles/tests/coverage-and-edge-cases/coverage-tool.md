@@ -30,7 +30,7 @@ status: draft
 
 ## Aşırıya kaçma
 
-- Yüzdenin düşmesi her zaman daha az sınamak demek değildir. `DayDate`'in kapsamı yüzde 84,9'a düştü, çünkü sınıf küçülünce kapsanmayan az sayıdaki satırın ağırlığı arttı; Martin o satırları test edilmeye değmeyecek kadar önemsiz bulur (16. bölüm SerialDate'i Yeniden Düzenleme: Sonra Doğrusunu Yapın, [sayfa 284](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-284.js)). Bu, aynı kitabın önemsiz testleri atlamamayı isteyen kuralıyla gerilim içindedir [sayfa 313](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-313.js); bkz. [Önemsiz görünen test atlanmaz](../what-to-compromise/dont-skip-trivial-tests.md). ◇ Yüzdeyi bir hedef değil, nedenine bakılacak bir işaret saymak bizim çıkarımımızdır.
+- Yüzdenin düşmesi her zaman daha az sınamak demek değildir. `DayDate`'in kapsamı yüzde 84,9'a düştü, çünkü sınıf küçülünce kapsanmayan az sayıdaki satırın ağırlığı arttı; Martin o satırları test edilmeye değmeyecek kadar önemsiz bulur (16. bölüm SerialDate'i Yeniden Düzenleme: Sonra Doğrusunu Yapın, [sayfa 284](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-284.js)). ◇ Bu, aynı kitabın önemsiz testleri atlamamayı isteyen kuralıyla gerilim içindedir; iki sözü birlikte okumak bizim çıkarımımızdır [sayfa 313](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-313.js); bkz. [Önemsiz görünen test atlanmaz](../what-to-compromise/dont-skip-trivial-tests.md). ◇ Yüzdeyi bir hedef değil, nedenine bakılacak bir işaret saymak bizim çıkarımımızdır.
 
 ## İlişkiler
 

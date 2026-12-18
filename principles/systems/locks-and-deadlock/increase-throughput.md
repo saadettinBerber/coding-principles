@@ -28,4 +28,4 @@ status: draft
 
 ## Aşırıya kaçma
 
-- Kitabın hesabı idealize bir dünya içindir [sayfa 335](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-335.js); 13. bölüm de eşzamanlılığın performansı ancak bazen ve paylaştırılacak çok bekleme süresi varsa iyileştirdiğini söyler (13. bölüm Eşzamanlılık: Efsaneler ve Yanılgılar, [sayfa 179](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-179.js)).
+- Kitabın hesabı idealize bir dünya içindir [sayfa 335](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-335.js); 13. bölüm de eşzamanlılığın performansı ancak bazen ve paylaştırılacak çok bekleme süresi varsa iyileştirdiğini söyler (13. bölüm Eşzamanlılık: Efsaneler ve Yanılgılar, [sayfa 179](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-179.js)); bkz. [Eşzamanlılık her zaman hızlandırmaz, çoğu zaman tasarımı değiştirir](../why-concurrency-is-hard/myths-and-misconceptions.md).

@@ -3,7 +3,7 @@ type: Konu
 title: Eşzamanlılık neden zordur?
 description: Eşzamanlılık neyin yapılacağını ne zaman yapılacağından ayıran bir stratejidir ve geçirimi de yapıyı da iyileştirebilir. Ama her zaman hızlandırmaz, çoğu zaman tasarımı değiştirir, ek yük getirir ve hataları çoğu zaman tekrarlanamaz. İki iş parçacığı paylaşınca tek bir satır bile binlerce yürütme yolu doğurur; neyin güvenli olduğunu bilmek için bellek modeli yeterince anlaşılmalıdır.
 tags: [clean-code]
-x-book: "Clean Code, 13. bölüm Eşzamanlılık (Brett L. Schuchert): giriş, Eşzamanlılık Neden?, Efsaneler ve Yanılgılar, Zorluklar (sayfa 178–180); Ek A Eşzamanlılık II (Brett L. Schuchert): Olası Yürütme Yolları, Yol Sayısı, Sonuç (sayfa 321–323, 326)"
+x-book: "Clean Code, 13. bölüm Eşzamanlılık (Brett L. Schuchert): giriş, Eşzamanlılık Neden?, Efsaneler ve Yanılgılar, Zorluklar (sayfa 178–180); Ek A Eşzamanlılık II (Brett L. Schuchert): Olası Yürütme Yolları; altındaki Yol Sayısı ve Sonuç başlıkları (sayfa 321–323, 326)"
 generated: { by: "claude/opus-5.5", at: "2026-12-17T22:28:22Z" }
 status: draft
 ---

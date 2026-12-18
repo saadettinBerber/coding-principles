@@ -26,7 +26,7 @@ status: draft
 
 ## Çiğnendiğini gösteren işaretler
 
-- Tek tek güvenli iki çağrının (örneğin `containsKey` ve `put`) arada kilit olmadan art arda kullanılması (Ek A: İş Parçacığına Güvenli Olmayan Sınıflar, [sayfa 328–329](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-328.js)).
+- Tek tek güvenli iki çağrının (örneğin `containsKey` ve `put`) arada kilit olmadan art arda kullanılması (Ek A: İş Parçacığına Güvenli Olmayan Sınıflar, [sayfa 328–329](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-328.js)); bkz. [Eşzamanlılık kütüphanesi tanınır](../concurrency-defense/know-your-library.md).
 - Aynı paylaşılan nesneyi her istemcinin kendisinin kilitlemesi gereken tasarım [sayfa 331](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-331.js).
 
 ## Aşırıya kaçma

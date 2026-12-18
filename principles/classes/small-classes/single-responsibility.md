@@ -30,4 +30,4 @@ status: draft
 ## Aşırıya kaçma
 
 - Jeff Langr'a göre tek sorumluluk ilkesi kadar temel bir kavram bile aşırıya kaçırılabilir (12. bölüm Ortaya Çıkış, Jeff Langr: Küçük Sınıflar ve Metotlar, [sayfa 176](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-176.js)).
-- Sınıf mantıksal olarak tamam sayılıyorsa sorumlulukları ayırmak için kaygılanmaya gerek yoktur; harekete geçmeyi asıl tetiklemesi gereken sistemdeki değişikliktir (10. bölüm Sınıflar: Değişim İçin Düzenleme, [sayfa 147](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-147.js)).
+- Sınıf mantıksal olarak tamam sayılıyorsa sorumlulukları ayırmak için kaygılanmaya gerek yoktur; harekete geçmeyi asıl tetiklemesi gereken sistemdeki değişikliktir (10. bölüm Sınıflar: Değişim İçin Düzenleme, [sayfa 147](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-147.js)); bkz. [Sınıfı yeniden düzenlemenin asıl tetikleyicisi değişikliğin kendisi olmalıdır](../organizing-for-change/change-is-the-trigger.md).

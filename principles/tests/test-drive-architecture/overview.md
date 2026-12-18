@@ -3,7 +3,7 @@ type: Konu
 title: Mimariyi test güdümlü geliştirmek
 description: Sistem ilk seferde doğru kurulmaz; alan mantığı mimari kaygılardan ayrılmış sade nesnelerle yazılabiliyorsa mimari de kod gibi test güdümlü, basitten karmaşığa büyütülebilir. Baştan büyük tasarım gerekmez; kararları mümkün olan son ana kadar ertelemek en iyisidir.
 tags: [clean-code]
-x-book: "Clean Code, 11. bölüm Sistemler (Kevin Dean Wampler): Bağımlılık Enjeksiyonu, Ölçeği Büyütmek, Çapraz Kesim Kaygıları, Java Vekilleri, Saf Java Görünüme Yönelik Programlama Çatıları, AspectJ Görünümleri, Sistem Mimarisini Test Güdümlü Geliştirin, Karar Vermeyi Optimize Edin, Sonuç (sayfa 157–169); 9. bölüm Birim Testleri: Testler -likleri Mümkün Kılar (sayfa 124)"
+x-book: "Clean Code, 11. bölüm Sistemler (Kevin Dean Wampler): Bağımlılık Enjeksiyonu, Ölçeği Büyütmek, Çapraz Kesim Kaygıları, Java Vekilleri, Saf Java AOP Framework'leri, AspectJ Görünümleri, Sistem Mimarisini Test Güdümlü Geliştirin, Karar Vermeyi Optimize Edin, Sonuç (sayfa 157–169); 9. bölüm Birim Testleri: Testler -likleri Mümkün Kılar (sayfa 124)"
 generated: { by: "claude/opus-5.5", at: "2026-12-17T21:46:04Z" }
 status: draft
 ---

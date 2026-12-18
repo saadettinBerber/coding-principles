@@ -3,7 +3,7 @@ type: İlke
 title: Yoksayılan test bir belirsizlik hakkında sorudur
 description: Gereksinim net olmadığında bir davranış ayrıntısı hakkındaki soru, yorum satırına alınmış ya da @Ignore ile işaretlenmiş bir test olarak sorulabilir; hangisinin seçileceği, belirsizliğin derlenebilen bir şeyle ilgili olup olmadığına bağlıdır.
 tags: [clean-code]
-x-book: "Clean Code, 4. bölüm Yorumlar: Sonuçlara Dair Uyarı (sayfa 58); 16. bölüm SerialDate'i Yeniden Düzenleme: Önce, Çalıştırın (sayfa 269); 17. bölüm Kokular ve Sezgisel Kurallar, Yorumlar: Yorum Satırına Alınmış Kod; Testler: Yoksayılan Bir Test, Bir Belirsizlikle İlgili Bir Sorudur (sayfa 287, 313)"
+x-book: "Clean Code, 4. bölüm Yorumlar: Sonuçlara Dair Uyarı (sayfa 58); 16. bölüm SerialDate'i Yeniden Düzenleme: Önce, Çalıştırın (sayfa 269); 17. bölüm Kokular ve Sezgisel Kurallar, Yorumlar: Yorum Satırına Alınmış Kod; Testler: Yoksayılan Bir Test, Bir Belirsizlikle İlgili Bir Sorudur, Testler Hızlı Olmalıdır (sayfa 287, 313–314)"
 generated: { by: "claude/opus-5.5", at: "2026-12-17T21:35:06Z" }
 status: draft
 ---
@@ -28,4 +28,5 @@ status: draft
 
 ## Aşırıya kaçma
 
-- Yorum satırına alma biçiminin bir sınırı vardır. Kitap yorum satırına alınmış koda karşı serttir: kimse silmeye cesaret edemediği için orada durup çürür ve görüldüğünde silinmelidir (17. bölüm Kokular ve Sezgisel Kurallar, Yorumlar: Yorum Satırına Alınmış Kod, [sayfa 287](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-287.js)). ◇ Bu kuralı yorum satırına alınmış testlere uygulamak bizim çıkarımımızdır.
+- Yorum satırına alma biçiminin bir sınırı vardır. Kitap yorum satırına alınmış koda karşı serttir: kimse silmeye cesaret edemediği için orada durup çürür ve görüldüğünde silinmelidir (17. bölüm Kokular ve Sezgisel Kurallar, Yorumlar: Yorum Satırına Alınmış Kod, [sayfa 287](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-287.js)). ◇ Bu kuralı yorum satırına alınmış testlere uygulamak bizim çıkarımımızdır. Yorum satırına alınmış SerialDate testleri için bkz. [Başka yere ait bilgi yorumda eskiyebilir](../../names-and-functions/lying-comments/misplaced-comments.md).
+- ◇ Yavaş olduğu için gerekçesi yazılarak kapatılan test de bir uyarıdır: kitaba göre yavaş test koşturulmaz ve işler sıkışınca paketten ilk çıkarılan odur (17. bölüm Kokular ve Sezgisel Kurallar, Testler: Testler Hızlı Olmalıdır, [sayfa 314](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-314.js)); bkz. [Testler hızlıdır](../first/fast.md). İki kuralı birlikte okumak bizim çıkarımımızdır.

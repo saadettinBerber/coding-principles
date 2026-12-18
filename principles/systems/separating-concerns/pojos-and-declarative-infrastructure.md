@@ -21,7 +21,7 @@ status: draft
 
 ## Plan yaparken
 
-- Alan sınıfları bir kabın türlerinden türemek ve onun yaşam döngüsü metotlarını sağlamak zorunda mı, yoksa çatıdan habersiz sade nesneler mi? (Ölçeği Büyütmek, [sayfa 160](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-160.js); [sayfa 163](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-163.js))
+- Alan sınıfları bir konteynerin türlerinden türemek ve onun yaşam döngüsü metotlarını sağlamak zorunda mı, yoksa çatıdan habersiz sade nesneler mi? (Ölçeği Büyütmek, [sayfa 160](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-160.js); [sayfa 163](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-163.js))
 - Altyapı, alan koduna elle yazılmış sarmalayıcılarla mı ekleniyor, yoksa bildirimsel olarak mı? [sayfa 162–163](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-162.js)
 
 ## Çiğnendiğini gösteren işaretler
@@ -35,4 +35,5 @@ status: draft
 
 ## İlişkiler
 
+- **hizmet eder:** [Alan mantığı sade nesnelerle yazılırsa mimari test güdümlü büyür](../../tests/test-drive-architecture/test-drive-the-architecture.md) — Sade nesnelerin test güdümlü geliştirilmesi daha kolaydır [sayfa 163](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-163.js); Wampler mimariyi test güdümlü büyütmeyi de bu nesnelere dayandırır (Sistem Mimarisini Test Güdümlü Geliştirin, [sayfa 166–167](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-166.js)).
 - **hizmet eder:** [Sistemin her yanına dokunan kaygılar da modüler tutulur](cross-cutting-concerns.md) — Kalıcılık, işlem, güvenlik, önbellek gibi çapraz kesim kaygıları sade nesnelere bildirimsel olarak eklenir [sayfa 163](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-163.js).
